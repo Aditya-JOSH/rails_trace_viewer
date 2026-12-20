@@ -18,6 +18,8 @@ Gem::Specification.new do |spec|
   spec.add_dependency "concurrent-ruby", "~> 1.3"
   spec.add_dependency "sidekiq", ">= 6.0", "< 9.0"
 
+  spec.add_development_dependency "rspec-rails"
+
   spec.metadata["allowed_push_host"] = "https://rubygems.org"
   spec.metadata["homepage_uri"] = spec.homepage
   spec.metadata["source_code_uri"] = "https://github.com/Aditya-JOSH/rails_trace_viewer"
